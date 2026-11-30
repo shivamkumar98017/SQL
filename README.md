@@ -88,9 +88,22 @@ By completing this repository, a learner will be able to:
    ```
 2. Open the `.sql` files in any SQL client (MySQL Workbench, DBeaver, pgAdmin, etc.) or notebook environment.
 3. Execute queries against a compatible database.
-4. Dataset context: E-commerce style schema (`customers`, `products`, `orders`, `order_items`, etc.).
+4. Use the CSV files in [`datasets/`](datasets/) to load the practice data into your SQL database.
 
-> **Note:** Some queries reference tables with the prefix `e1.` (e.g., `e1.customers`). Adjust the schema name according to your environment.
+### Dataset Structure
+
+The repository uses an e-commerce-style relational dataset. The intended tables include:
+
+| Table | Purpose |
+|---|---|
+| `customers` | Customer details |
+| `products` | Product catalogue and prices |
+| `orders` | Customer order records |
+| `order_items` | Products, quantities, and prices within each order |
+
+See [`datasets/README.md`](datasets/README.md) for the dataset folder guide and table relationships.
+
+> **Note:** The SQL scripts may use a schema prefix such as `e1.` (for example, `e1.customers`). Create or select the matching schema, or remove/replace the prefix for your database.
 
 ---
 
