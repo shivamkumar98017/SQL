@@ -153,3 +153,28 @@ A teacher can clearly see:
   <a href="https://x.com/shivamk344007">X</a> •
   <a href="mailto:shivamk34442@gmail.com">Email</a>
 </p>
+
+
+## Query Workflow
+
+Use this repository as a practical SQL workbook:
+
+1. Start with the numbered scripts and keep the sequence intact.
+2. Read the comments and inspect the table/column names before running a query.
+3. Execute a query, inspect its result, then change filters, grouping columns, or sort order.
+4. Re-solve the practice questions without looking at earlier examples.
+5. Compare equivalent approaches where possible (for example, filtering before vs. after aggregation).
+
+### Skills Demonstrated
+
+- Querying and filtering relational data
+- Aggregation and grouped reporting
+- Combining related tables with joins
+- Conditional logic and analytical window functions
+- Translating business questions into SQL queries
+
+### Related Repositories
+
+Continue the data workflow with [NumPy Playground](https://github.com/shivamkumar98017/numpy-playground), [Pandas EDA Practice](https://github.com/shivamkumar98017/Pandas-EDA-Practice), and [Feature Engineering](https://github.com/shivamkumar98017/Feature-Engineering).
+
+> **Compatibility note:** Run scripts against a database schema that matches the table names and syntax used in each file. Some examples use a schema prefix; adjust it to your local database when needed.
