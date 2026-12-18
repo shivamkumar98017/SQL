@@ -32,8 +32,6 @@ Follow this exact sequence for the best results:
 
 > Complete both Python repositories first, then finish SQL before moving to NumPy.
 
-> **Note:** Some concepts that are intentionally not covered in this repository are explained in detail in the next repositories of this learning series. Follow the Recommended Learning Path above so you don’t have to re-learn the same topics.
-
 ---
 
 ## Overview
