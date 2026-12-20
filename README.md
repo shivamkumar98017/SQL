@@ -148,21 +148,11 @@ flowchart TD
 
 ## What I Practised & Learned
 
-The practice SQL scripts apply query-writing skills to an e-commerce dataset and business-style questions. They demonstrate practice with:
+I used an e-commerce-style database to practise answering questions that resemble everyday business analysis. For example, I worked on comparing product MRP with selling prices to calculate discounts, summarising sales and revenue, and checking inventory across products and warehouses. This helped me see how a database query can turn rows of stored information into a useful business summary.
 
-- Filtering rows with `WHERE`, including status, price, and transaction conditions.
-- Summarising data with `COUNT`, `SUM`, `AVG`, `MIN`, and `MAX`.
-- Grouping records by supplier, product, category, warehouse, payment method, customer, employee, and city using `GROUP BY`.
-- Filtering grouped results with `HAVING`, sorting with `ORDER BY`, and limiting results with `LIMIT`.
-- Comparing product MRP and selling prices, and calculating discount amounts and percentages.
-- Calculating sales quantities, revenue, inventory levels, payment summaries, and order statistics.
-- Using subqueries to compare values against overall and category-level averages, and to identify highest or top-priced products.
-- Combining customers, orders, order items, products, categories, warehouses, and employees with joins.
-- Preserving unmatched warehouse records with `LEFT JOIN` and handling missing totals with `COALESCE`.
-- Applying conditional logic with `CASE WHEN` and practising multi-step business reporting.
-- Working with analytical SQL patterns that lead into the repository's Window Functions modules.
+One important lesson was understanding **when to filter rows with `WHERE` and when to filter grouped results with `HAVING`**. I also practised joining customers, orders, products, categories, warehouses, and employees, including keeping unmatched warehouse records with a `LEFT JOIN`.
 
-These are skills demonstrated by the practice scripts; the repository's numbered topic files and window-function notebooks provide the broader learning sequence.
+The scripts cover aggregations, subqueries, conditional reporting, and the path towards window functions. The emphasis is on writing queries that answer a question, not simply memorising SQL commands.
 
 ## Author
 
