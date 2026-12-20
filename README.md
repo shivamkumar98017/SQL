@@ -148,11 +148,11 @@ flowchart TD
 
 ## What I Practised & Learned
 
-I used an e-commerce-style database to practise answering questions that resemble everyday business analysis. For example, I worked on comparing product MRP with selling prices to calculate discounts, summarising sales and revenue, and checking inventory across products and warehouses. This helped me see how a database query can turn rows of stored information into a useful business summary.
+I used an e-commerce-style database to answer business questions across customers, orders, products, order items, categories, employees, and warehouses. One substantial exercise was to report each warehouse's order count, quantity sold, and sales value while still retaining warehouses with no matching orders. I used `LEFT JOIN`, aggregation, and `COALESCE` for that task, then filtered the grouped results using `HAVING`. Other exercises compared customer spending with the average customer spend and calculated product-level sales.
 
-One important lesson was understanding **when to filter rows with `WHERE` and when to filter grouped results with `HAVING`**. I also practised joining customers, orders, products, categories, warehouses, and employees, including keeping unmatched warehouse records with a `LEFT JOIN`.
+**What I understood:** SQL analysis is about getting the *right level of detail*. Joining tables gives access to related information, but grouping determines what one output row represents. I also learned the practical difference between `WHERE` (filter rows before grouping) and `HAVING` (filter groups after aggregation). `LEFT JOIN` is useful when the report must preserve records from the main table even when related records are absent.
 
-The scripts cover aggregations, subqueries, conditional reporting, and the path towards window functions. The emphasis is on writing queries that answer a question, not simply memorising SQL commands.
+**What challenged me:** Planning the query in the right order—identify the output grain, choose the tables and join keys, aggregate the measures, then apply the filter. Multi-table joins and nested averages require extra care because an incorrect join or grouping level can produce a plausible-looking but misleading total. I want to continue validating query results against smaller subsets and known examples.
 
 ## Author
 
