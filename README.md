@@ -134,6 +134,24 @@ A teacher can clearly see:
 
 ---
 
+## What I Practised & Learned
+
+The practice SQL scripts apply query-writing skills to an e-commerce dataset and business-style questions. They demonstrate practice with:
+
+- Filtering rows with `WHERE`, including status, price, and transaction conditions.
+- Summarising data with `COUNT`, `SUM`, `AVG`, `MIN`, and `MAX`.
+- Grouping records by supplier, product, category, warehouse, payment method, customer, employee, and city using `GROUP BY`.
+- Filtering grouped results with `HAVING`, sorting with `ORDER BY`, and limiting results with `LIMIT`.
+- Comparing product MRP and selling prices, and calculating discount amounts and percentages.
+- Calculating sales quantities, revenue, inventory levels, payment summaries, and order statistics.
+- Using subqueries to compare values against overall and category-level averages, and to identify highest or top-priced products.
+- Combining customers, orders, order items, products, categories, warehouses, and employees with joins.
+- Preserving unmatched warehouse records with `LEFT JOIN` and handling missing totals with `COALESCE`.
+- Applying conditional logic with `CASE WHEN` and practising multi-step business reporting.
+- Working with analytical SQL patterns that lead into the repository's Window Functions modules.
+
+These are skills demonstrated by the practice scripts; the repository's numbered topic files and window-function notebooks provide the broader learning sequence.
+
 ## Author
 
 <p align="center">
