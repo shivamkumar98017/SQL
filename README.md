@@ -134,6 +134,18 @@ A teacher can clearly see:
 
 ---
 
+## Learning Map
+
+```mermaid
+flowchart TD
+ A["SELECT & WHERE"] --> B["Sorting & Filtering"]
+ B --> C["Aggregations"]
+ C --> D["GROUP BY & HAVING"]
+ D --> E["JOINs"]
+ E --> F["Subqueries & Business Analysis"]
+ F --> G["Window Functions"]
+```
+
 ## What I Practised & Learned
 
 The practice SQL scripts apply query-writing skills to an e-commerce dataset and business-style questions. They demonstrate practice with:
